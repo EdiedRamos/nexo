@@ -26,11 +26,11 @@ Hoy vive en `src/app/page.tsx`. Despensa, Entrenar, Sesión, Progreso y Perfil t
 
 | Comando | Uso |
 | --- | --- |
-| `npm run dev` | Inicia el servidor de desarrollo con Next.js. |
-| `npm test` | Ejecuta las pruebas de dominio y de pantallas con Vitest. |
-| `npm run test:watch` | Vuelve a ejecutar las pruebas al editar archivos. |
-| `npm run lint` | Comprueba el código con ESLint. |
-| `npm run build` | Genera la compilación de producción. |
+| `bun run dev` | Inicia el servidor de desarrollo con Next.js. |
+| `bun run test` | Ejecuta las pruebas de dominio y de pantallas con Vitest. |
+| `bun run test:watch` | Vuelve a ejecutar las pruebas al editar archivos. |
+| `bun run lint` | Comprueba el código con ESLint. |
+| `bun run build` | Genera la compilación de producción. |
 
 Usa `bun install --frozen-lockfile` para instalar las dependencias. Si añades una pantalla, comprueba su renderizado en `src/test/app-routing.test.tsx` y abre la URL directamente en el servidor local.
 
