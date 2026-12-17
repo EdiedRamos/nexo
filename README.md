@@ -1,5 +1,4 @@
 # nexo
-PWA en Next.js para nutrición inteligente (despensa y fotos con IA) y entrenamiento en casa con temporizadores HUD, música y métricas.
 
 Aplicación en español para registrar comidas, entrenar en casa y consultar el progreso. Usa Next.js App Router, React, TypeScript y Tailwind CSS.
 
